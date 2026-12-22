@@ -1,0 +1,13 @@
+[project]
+name="jagadish-system-design-expansion-reliability-security-lab"
+version="0.1.0"
+description="System Design Expansion Part 13 - Reliability and Security"
+requires-python=">=3.10"
+dependencies=[]
+
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where=["src"]
